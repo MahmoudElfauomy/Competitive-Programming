@@ -129,6 +129,13 @@ void MO ()
         if ( q.extra )
         Toggle(q.extra) ;
     }
+
+    // clear
+    // for (int i = 1; i <= n; i++) {
+    //     if (vis[i]) {
+    //         Toggle(i);
+    //     }
+    // }
 }
 
 int main ()
